@@ -1,21 +1,26 @@
-# Hola, soy Daniel David Arteaga (AntionART) 👋
+# Daniel David Arteaga Perez (`AntionART`)
 
-**Desarrollador de Software & Arquitecto de Soluciones Empresariales**  
-Especializado en sistemas hospitalarios, automatización de procesos clínicos, integración con bases de datos médicas y despliegue en infraestructura Windows Server.
-
----
-
-### 🚀 Proyecto Destacado
-* **NeuroTurn Ecosystem:** Suite institucional para IPS/clínicas que integra gestión de turnos en tiempo real (SSE + voz TTS), kioscos, pantallas TV, agendamiento con **Panacea**, auditoría y soportes PGP, Talento Humano (kárdex de vacaciones y cartas oficiales en PDF), PQRS multi-buzón, respaldos automatizados y consola de administración remota.
+**Software Engineer | Full Stack Developer**  
+Building scalable applications, automation tools, SaaS platforms, and multiplayer game technologies.
 
 ---
 
-### 🛠️ Stack Tecnológico
-* **Backend & Datos:** Node.js, JavaScript, SQL Server (`mssql`), REST APIs, Server-Sent Events (SSE).
-* **Frontend:** HTML5, CSS3, JavaScript modular.
-* **Infraestructura & Seguridad:** Windows Server, PowerShell, Inno Setup, Bytenode, cifrado AES-256-GCM, Git/GitHub.
+### 💡 Qué hago
+* Diseño y desarrollo de **plataformas SaaS** y aplicaciones web escalables de extremo a extremo.
+* Arquitectura de **APIs REST**, sistemas en tiempo real (SSE / WebSockets) y automatización de procesos.
+* Integración con bases de datos relacionales/NoSQL, seguridad aplicada y despliegue en servidores Windows/Linux.
+* Exploración y desarrollo de **tecnologías para videojuegos multijugador**.
+
+---
+
+### 🛠️ Stack & Herramientas
+* **Backend & Runtime:** Node.js, JavaScript / TypeScript, Python, REST APIs, Server-Sent Events (SSE).
+* **Frontend:** HTML5, CSS3, JavaScript moderno, diseño de interfaces reactivas.
+* **Bases de Datos:** SQL Server, PostgreSQL, MySQL, MongoDB.
+* **DevOps & Seguridad:** Git / GitHub, Windows Server, PowerShell, empaquetado/distribución de software, cifrado y licenciamiento.
 
 ---
 
 ### 📫 Contacto
 * **GitHub:** [@AntionART](https://github.com/AntionART)
+* **LinkedIn:** [daniel-david-arteaga-perez](https://www.linkedin.com/in/daniel-david-arteaga-perez-428a2029a)
