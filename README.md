@@ -29,6 +29,9 @@ Tecnólogo en Desarrollo de Software y estudiante de último ciclo de **Ingenier
 - **Ecosistema Móvil: AntionMoney & Antion Gym**  
   Aplicaciones móviles *offline-first* en React Native, Expo (SDK 54), TypeScript, NativeWind, Expo SQLite (WAL) y Zustand.
 
+- **ValenFox — Suite Móvil y Estudio 3D de Crochet (Android / Three.js)** *(Privado · 129/129 tests aprobados)*  
+  Aplicación móvil nativa Android (React 19, Capacitor v8, Tailwind CSS v4, Dexie.js/IndexedDB) con motor de simulación 3D offline en **Three.js** para modelado de patrones amigurumi, parser bilingüe (ES/EN), contador táctil de puntos/vueltas, calculadora de costos y gestión de pedidos.
+
 ---
 
 ### 🛠️ Stack & Herramientas
